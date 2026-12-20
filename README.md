@@ -1,5 +1,7 @@
 # agentdesk
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 A **rootless, headless X11 desktop for AI agents** on Fedora — Xvfb + openbox + x11vnc + noVNC, all unpacked into `~/.local/agentdesk` (no `/usr`, no sudo, never touches your real `:0` desktop).
 
 给 AI agent 用的独立无头桌面：截图、点按、打字都在自己的 `:99` 上，不打扰你正在用的屏幕。
@@ -107,4 +109,4 @@ root/                 # 解包出来的二进制（不入库）
 
 ## License
 
-MIT — 见 `LICENSE`。
+MIT + NO CLAUDE License (MITNC-1.0) — 见 [LICENSE](LICENSE)。
